@@ -1,0 +1,7 @@
+id: island-takeshima
+type: fill
+source: takeshima
+source-layer: island
+paint:
+  fill-color: "#f2efe9"
+  fill-opacity: 1

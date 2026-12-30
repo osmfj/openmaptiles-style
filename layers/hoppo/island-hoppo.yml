@@ -1,0 +1,7 @@
+id: island-hoppo
+type: fill
+source: hoppo
+source-layer: island
+paint:
+  fill-color: "#f2efe9"
+  fill-opacity: 1

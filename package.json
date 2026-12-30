@@ -4,7 +4,11 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "test": "echo \"Error: no test specified\" && exit 1"
+    "test": "echo \"Error: no test specified\" && exit 1",
+    "convert": "charites convert build/style/style.json style.yml",
+    "migrate": "bash migrate.sh",
+    "preview": "charites serve style-preview.yml",
+    "build": "charites build style.yml style.json"
   },
   "keywords": [],
   "author": "",
@@ -17,5 +21,8 @@
     }
   },
   "packageManager": "pnpm@12.31.0",
-  "type": "module"
+  "type": "module",
+  "dependencies": {
+    "@unvt/charites": "^2.1.16"
+  }
 }

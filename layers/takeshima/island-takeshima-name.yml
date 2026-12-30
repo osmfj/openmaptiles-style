@@ -1,0 +1,19 @@
+id: island-takeshima-name
+type: symbol
+source: takeshima
+source-layer: island
+layout:
+  text-field: "{name}"
+  text-font:
+    - "Open Sans Regular"
+    - "Noto Sans Regular"
+  text-size:
+    stops:
+      - - 10
+        - 14
+      - - 15
+        - 24
+paint:
+  text-color: "#333"
+  text-halo-color: rgba(255, 255, 255, 0.8)
+  text-halo-width: 1.2

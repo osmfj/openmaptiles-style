@@ -1,0 +1,6 @@
+*.tar.gz
+node_modules/
+build/
+layers/*.yml
+*.yml
+style.json
